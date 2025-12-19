@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 5 Demo - Responsive Navbar & Contact</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Responsive Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-bootstrap-fill me-2"></i>Bootstrap Demo
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-light ms-lg-3">
+                    <i class="bi bi-box-arrow-in-right"></i> Sign In
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container text-center text-white">
+            <h1 class="display-4 fw-bold">Build Responsive Websites</h1>
+            <p class="lead">A demo page featuring a responsive Bootstrap navbar and contact section.</p>
+            <a href="#contact" class="btn btn-primary btn-lg mt-3">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container my-5 pt-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <h2>About This Demo</h2>
+                <p>This page demonstrates how to build a <strong>responsive navigation bar</strong> and a <strong>contact information section with an embedded map</strong> using Bootstrap 5 components. The layout adapts to all screen sizes.</p>
+                
+                <div class="alert alert-info mt-4">
+                    <h4><i class="bi bi-lightbulb"></i> Tutorial Video</h4>
+                    <p>This demo was inspired by the tutorial video: <em>"Bootstrap 5 Crash Course | Website Build & Deploy"</em>. The code is structured to be clear and customizable.</p>
+                </div>
+
+                <!-- Additional Bootstrap Component: Cards -->
+                <h3 class="mt-5">Extra Components</h3>
+                <div class="row row-cols-1 row-cols-md-3 g-4 my-3">
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="bi bi-phone display-6 text-primary"></i>
+                                <h5 class="card-title mt-3">Fully Responsive</h5>
+                                <p class="card-text">The navbar and contact section work perfectly on mobile, tablet, and desktop.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="bi bi-geo-alt display-6 text-success"></i>
+                                <h5 class="card-title mt-3">Interactive Map</h5>
+                                <p class="card-text">Embedded Google Map with a custom marker for location visualization.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body text-center">
+                                <i class="bi bi-palette display-6 text-warning"></i>
+                                <h5 class="card-title mt-3">Custom Styling</h5>
+                                <p class="card-text">Enhanced with custom CSS for a unique look while keeping Bootstrap's core.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Info & Map Sidebar -->
+            <div class="col-lg-4 mt-5 mt-lg-0">
+                <div class="sticky-top" style="top: 80px;">
+                    <div class="card shadow">
+                        <div class="card-header bg-primary text-white">
+                            <h4 class="mb-0"><i class="bi bi-geo-alt-fill me-2"></i>Contact & Location</h4>
+                        </div>
+                        <div class="card-body">
+                            <h5><i class="bi bi-building text-primary"></i> Our Office</h5>
+                            <p class="card-text">
+                                123 Web Development Street<br>
+                                San Francisco, CA 94107<br>
+                                United States
+                            </p>
+                            
+                            <hr>
+                            
+                            <h5><i class="bi bi-envelope text-primary"></i> Contact Info</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="bi bi-telephone me-2"></i> <strong>Phone:</strong> +1 (555) 123-4567</li>
+                                <li class="mb-2"><i class="bi bi-envelope me-2"></i> <strong>Email:</strong> info@example.com</li>
+                                <li><i class="bi bi-clock me-2"></i> <strong>Hours:</strong> Mon-Fri, 9AM-6PM</li>
+                            </ul>
+                            
+                            <hr>
+                            
+                            <h5><i class="bi bi-map text-primary"></i> Interactive Map</h5>
+                            <!-- Embedded Google Map (using an iframe as a static example) -->
+                            <div class="map-container mt-3">
+                                <iframe 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.681434336752!2d-122.419416384682!3d37.774929779759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808c9a3f3f0d%3A0x114c6e9c8b4e1b1!2sSan+Francisco%2C+CA%2C+USA!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s" 
+                                    width="100%" 
+                                    height="250" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy">
+                                </iframe>
+                                <p class="text-muted small mt-2"><i class="bi bi-info-circle"></i> This is an embedded Google Map showing San Francisco as an example location.</p>
+                            </div>
+
+                            <!-- Contact Form (Extra Component) -->
+                            <div class="mt-4">
+                                <h6><i class="bi bi-chat-dots text-primary"></i> Quick Message</h6>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email">
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="2" placeholder="Your Message"></textarea>
+                                </div>
+                                <button class="btn btn-primary w-100">Send Message</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p>Bootstrap 5 Demo &copy; 2023 | Created for Educational Purposes</p>
+            <p class="mb-0">
+                <a href="#" class="text-white me-3"><i class="bi bi-github"></i> GitHub</a>
+                <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i> Twitter</a>
+                <a href="#" class="text-white"><i class="bi bi-linkedin"></i> LinkedIn</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
